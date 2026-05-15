@@ -1,0 +1,38 @@
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Java
+target/
+*.class
+*.log
+
+# Node
+node_modules/
+dist/
+coverage/
+.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Runtime data
+data/
+uploads/
+minio/
+postgres/
+redis/
+grafana/
+
