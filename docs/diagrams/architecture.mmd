@@ -1,0 +1,18 @@
+flowchart LR
+  Web["React Frontend"] --> Gateway["API Gateway"]
+  Gateway --> Auth["Auth Service"]
+  Gateway --> Users["User Service"]
+  Gateway --> Images["Image Service"]
+  Gateway --> ML["AI Prediction Service"]
+  Images --> MinIO[("MinIO/S3")]
+  Images --> Kafka[("Kafka")]
+  Kafka --> ML
+  Kafka --> Audit["Audit Service"]
+  ML --> Reports["Report Service"]
+  Reports --> Notifications["Notification Service"]
+  Notifications --> WebSocket["WebSocket Clients"]
+  Gateway --> Redis[("Redis")]
+  Auth --> Postgres[("PostgreSQL")]
+  Images --> Postgres
+  ML --> Elastic[("Elasticsearch")]
+

@@ -1,0 +1,8 @@
+erDiagram
+  USERS ||--o{ REFRESH_TOKENS : owns
+  USERS ||--o{ SCANS : uploads
+  SCANS ||--o{ PREDICTIONS : receives
+  SCANS ||--o{ REPORTS : has
+  USERS ||--o{ NOTIFICATIONS : receives
+  USERS ||--o{ AUDIT_LOGS : acts
+
